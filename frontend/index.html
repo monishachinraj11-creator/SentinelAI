@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SentinelAI | Operations Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h2>◈ SentinelAI</h2>
+      <p class="muted">AUTONOMOUS OPERATIONS</p>
+
+      <nav>
+        <a class="active" href="#overview">Overview</a>
+        <a href="#services">Services</a>
+        <a href="#incidents">Incidents</a>
+        <a href="#analysis">AI Analysis</a>
+        <a href="#recovery">Recovery</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <span class="online-dot"></span>
+        Monitoring active
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="muted">OPERATIONS CENTER</p>
+          <h1>System Overview</h1>
+        </div>
+        <span class="status-pill">● SYSTEM MONITORING</span>
+      </header>
+
+      <section id="overview">
+        <div class="welcome">
+          <div>
+            <p class="muted">SENTINELAI CONTROL CENTER</p>
+            <h2>Infrastructure Health Dashboard</h2>
+            <p>Monitor, investigate, and recover services.</p>
+          </div>
+          <button id="simulateBtn">Simulate Failure</button>
+        </div>
+
+        <div class="stats">
+          <article class="stat-card">
+            <p>Monitored Services</p>
+            <h2 id="totalServices">1</h2>
+          </article>
+          <article class="stat-card">
+            <p>Healthy Services</p>
+            <h2 id="healthyServices">1</h2>
+          </article>
+          <article class="stat-card">
+            <p>Active Incidents</p>
+            <h2 id="activeIncidents">0</h2>
+          </article>
+          <article class="stat-card">
+            <p>Resolved Incidents</p>
+            <h2 id="resolvedIncidents">0</h2>
+          </article>
+        </div>
+      </section>
+
+      <section id="services" class="panel">
+        <div class="section-heading">
+          <h2>Service Health</h2>
+          <span class="muted">Live status</span>
+        </div>
+
+        <div class="service-row">
+          <div>
+            <h3>Demo Application</h3>
+            <p class="muted">Primary monitored service</p>
+          </div>
+          <span id="serviceStatus" class="status-pill healthy">HEALTHY</span>
+        </div>
+
+        <div class="metrics">
+          <div>
+            <p class="muted">Response Time</p>
+            <h3 id="responseTime">200 ms</h3>
+          </div>
+          <div>
+            <p class="muted">Error Rate</p>
+            <h3 id="errorRate">0%</h3>
+          </div>
+          <div>
+            <p class="muted">CPU Usage</p>
+            <h3 id="cpuUsage">25%</h3>
+          </div>
+          <div>
+            <p class="muted">Memory Usage</p>
+            <h3 id="memoryUsage">40%</h3>
+          </div>
+        </div>
+      </section>
+
+      <section id="incidents" class="panel">
+        <div class="section-heading">
+          <h2>Recent Incidents</h2>
+          <span class="muted">Incident history</span>
+        </div>
+        <div id="incidentList" class="empty-state">
+          No incidents detected.
+        </div>
+      </section>
+
+      <section id="analysis" class="panel">
+        <div class="section-heading">
+          <h2>AI Root Cause Analysis</h2>
+          <span class="ai-label">AI POWERED</span>
+        </div>
+        <div id="analysisResult" class="analysis-box">
+          <p>AI analysis will appear here after an incident is detected.</p>
+        </div>
+        <button id="analyzeBtn" disabled>Analyze Incident</button>
+      </section>
+
+      <section id="recovery" class="panel">
+        <div class="section-heading">
+          <h2>Recovery Center</h2>
+        </div>
+        <p class="muted">
+          Review the AI recommendation before approving a recovery action.
+        </p>
+        <button id="recoverBtn" disabled>Approve & Recover</button>
+        <p id="recoveryMessage" class="muted"></p>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
